@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Avelis — Оставить заявку</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+</header>
+<!-- ===== HEADER ===== -->
+<header class="header">
+<div class="container nav-wrap">
+<div class="header-left">
+<button aria-expanded="false" aria-label="Открыть меню" class="menu-toggle" type="button">
+<span></span>
+<span></span>
+</button>
+<a class="logo" href="index.html">
+<span class="logo-main">Avelis</span>
+<span class="logo-sub">Selection</span>
+</a>
+</div>
+<nav aria-label="Основная навигация" class="nav nav--compact">
+<a href="fashion.html">Брендовая одежда</a>
+<a href="for-professionals.html">Для профессионалов</a>
+<a href="perfume.html">Косметика и парфюмерия</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-header" href="request.html">Оставить заявку</a>
+</div>
+</div>
+</header>
+<!-- ===== BURGER MENU ===== -->
+<div aria-hidden="true" class="menu-overlay" id="site-menu">
+<div class="menu-panel">
+<div class="menu-panel__top">
+<span class="menu-panel__eyebrow">Меню</span>
+<button aria-label="Закрыть меню" class="menu-close" type="button">×</button>
+</div>
+<div class="menu-panel__group">
+<span class="menu-panel__title">Страницы</span>
+<nav aria-label="Страницы сайта" class="menu-panel__nav">
+<a href="index.html">Главная</a>
+<a href="about.html">О нас</a>
+<a href="delivery.html">Доставка и оплата</a>
+<a href="faq.html">Часто задаваемые вопросы</a>
+<a href="blog.html">Блог</a>
+<a href="in-stock.html">В наличии</a>
+<a href="contacts.html">Контакты</a>
+</nav>
+</div>
+<div class="menu-panel__bottom">
+<a class="btn btn-dark menu-panel__cta" href="request.html">Оставить заявку</a>
+</div>
+</div>
+</div><main>
+<section class="page-hero page-hero--request">
+<div aria-hidden="true" class="page-hero__bg page-hero__bg--request"></div>
+<div aria-hidden="true" class="page-hero__overlay"></div>
+<div class="container page-hero__inner page-hero__inner--center">
+<div class="page-hero__content page-hero__content--plain">
+<div class="eyebrow light">Request</div>
+<h1>Оставить <em>заявку</em></h1>
+<p>Отправьте точную позицию, каталог или список товаров. Чем подробнее исходные данные, тем быстрее и понятнее можно перейти к следующему этапу.</p>
+</div>
+</div>
+</section>
+<section class="section request-page">
+<div class="container">
+<div class="request-shell">
+<div class="request-shell__intro">
+<div class="eyebrow">Request format</div>
+<h2>Что можно указать в сообщении</h2>
+<p>Бренд, модель, аромат, размер, цвет, объем, состав, магазин, направление каталога, sale-подборку или уже готовый список позиций.</p>
+<div class="request-shell__note">
+<strong>Подсказка:</strong>
+<span>Если есть фото, ссылка, скриншот или пример позиции, их тоже стоит приложить.</span>
+</div>
+</div>
+<form class="request-form">
+<div class="form-grid">
+<label class="form-field">
+<span>Тип запроса</span>
+<select name="request_type" required="">
+<option value="">Выберите вариант</option>
+<option value="exact">Точная позиция</option>
+<option value="catalog">Каталог</option>
+<option value="sale">Sale / outlet</option>
+<option value="stock">Товар в наличии</option>
+<option value="professional">Для профессионалов</option>
+</select>
+</label>
+<label class="form-field">
+<span>Категория / бренд</span>
+<input name="category_brand" placeholder="Например: Byredo, Prada, детские товары" required="" type="text"/>
+</label>
+<label class="form-field">
+<span>Ваше имя</span>
+<input name="name" placeholder="Введите имя" required="" type="text"/>
+</label>
+<label class="form-field">
+<span>Email</span>
+<input name="email" placeholder="example@mail.com" required="" type="email"/>
+</label>
+<label class="form-field form-field--full">
+<span>Комментарий</span>
+<textarea name="comment" placeholder="Опишите позицию, желаемые параметры, магазин, размер, оттенок, объем или любые важные детали" rows="6"></textarea>
+</label>
+</div>
+<div class="form-actions">
+<button class="btn btn-dark" type="submit">Отправить запрос</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+<div class="container">
+<div class="site-footer__top">
+<div class="site-footer__brand">
+<a class="logo logo--footer" href="index.html">
+<span class="logo-main">Avelis</span>
+<span class="logo-sub">Selection</span>
+</a>
+<p class="site-footer__text">
+          Брендовые вещи, косметика, парфюмерия, детские товары и другие позиции по понятному запросу — с акцентом на доверие, спокойствие за выбор и удобный формат работы.
+        </p>
+</div>
+<div class="site-footer__nav">
+<div class="site-footer__col">
+<span class="site-footer__title">Навигация</span>
+<a href="index.html">Главная</a>
+<a href="about.html">О нас</a>
+<a href="delivery.html">Доставка и оплата</a>
+<a href="faq.html">Часто задаваемые вопросы</a>
+<a href="contacts.html">Контакты</a>
+</div>
+<div class="site-footer__col">
+<span class="site-footer__title">Направления</span>
+<a href="fashion.html">Брендовая одежда</a>
+<a href="perfume.html">Косметика и парфюмерия</a>
+<a href="about.html">Детские товары</a>
+<a href="for-professionals.html">Для профессионалов</a>
+<a href="in-stock.html">В наличии</a>
+</div>
+<div class="site-footer__col">
+<span class="site-footer__title">Контакты и соцсети</span>
+<a href="mailto:kelshina45@gmail.com">kelshina45@gmail.com</a>
+<a href="tel:+79114579816">+7 911 457 98 16</a>
+<a href="https://t.me/+79114579816" target="_blank">Telegram</a>
+<a href="tel:+79114579816">imo</a>
+<a href="https://vk.com/id11091933" target="_blank">VK</a>
+<a href="https://www.youtube.com/@SlemFm" target="_blank">YouTube</a>
+</div>
+</div>
+</div>
+<div class="site-footer__bottom">
+<span>© Avelis Selection</span>
+<span>Брендовые позиции, каталоги и товары в наличии</span>
+</div>
+</div>
+</footer>
+<script defer="" src="index.js"></script>
+</body>
+</html>

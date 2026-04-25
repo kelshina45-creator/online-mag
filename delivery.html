@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Avelis — Доставка и оплата</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+<div class="container nav-wrap">
+<div class="header-left">
+<button aria-expanded="false" aria-label="Открыть меню" class="menu-toggle" type="button">
+<span></span>
+<span></span>
+</button>
+<a class="logo" href="index.html">
+<span class="logo-main">Avelis</span>
+<span class="logo-sub">Selection</span>
+</a>
+</div>
+<nav aria-label="Основная навигация" class="nav nav--compact">
+<a href="fashion.html">Брендовая одежда</a>
+<a href="for-professionals.html">Для профессионалов</a>
+<a href="perfume.html">Косметика и парфюмерия</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-header" href="request.html">Оставить заявку</a>
+</div>
+</div>
+</header>
+<div aria-hidden="true" class="menu-overlay" id="site-menu">
+<div class="menu-panel">
+<div class="menu-panel__top">
+<span class="menu-panel__eyebrow">Меню</span>
+<button aria-label="Закрыть меню" class="menu-close" type="button">×</button>
+</div>
+<div class="menu-panel__group">
+<span class="menu-panel__title">Страницы</span>
+<nav aria-label="Страницы сайта" class="menu-panel__nav">
+<a href="index.html">Главная</a>
+<a href="about.html">О нас</a>
+<a href="delivery.html">Доставка и оплата</a>
+<a href="faq.html">Часто задаваемые вопросы</a>
+<a href="blog.html">Блог</a>
+<a href="in-stock.html">В наличии</a>
+<a href="contacts.html">Контакты</a>
+</nav>
+</div>
+<div class="menu-panel__bottom">
+<a class="btn btn-dark menu-panel__cta" href="request.html">Оставить заявку</a>
+</div>
+</div>
+</div>
+<main>
+<section class="page-hero page-hero--delivery">
+<video autoplay="" class="page-hero__video" loop="" muted="" playsinline="">
+<source src="images/comprasRos.mp4" type="video/mp4"/>
+</video>
+<!-- Если видео временно не работает, можно вернуть fallback -->
+<!-- <div class="page-hero__bg page-hero__bg--delivery" aria-hidden="true"></div> -->
+<div aria-hidden="true" class="page-hero__overlay"></div>
+<div class="container page-hero__inner page-hero__inner--center">
+<div class="page-hero__content page-hero__content--plain">
+<div class="eyebrow light">Delivery &amp; Payment</div>
+<h1>Понятный путь заказа от запроса до получения</h1>
+<p>
+        Для наших клиентов важно не только найти нужный бренд, но и понимать, как проходит заказ. Поэтому мы выстраиваем процесс так, чтобы он был спокойным, прозрачным и понятным на каждом этапе.
+      </p>
+</div>
+</div>
+</section>
+<section class="section delivery-steps">
+<div class="container">
+<div class="section-head center">
+<div class="eyebrow">How it works</div>
+<h2>Как проходит заказ</h2>
+<p>
+            Мы делаем процесс понятным для клиента: от первого сообщения до подтверждения и получения заказа.
+          </p>
+</div>
+<div class="steps-grid">
+<article class="step-card">
+<span class="step-card__num">01</span>
+<h3>Вы отправляете запрос</h3>
+<p>Можно прислать название бренда, модель, нужную позицию, фото, ссылку или готовый список товаров.</p>
+</article>
+<article class="step-card">
+<span class="step-card__num">02</span>
+<h3>Мы уточняем детали</h3>
+<p>Согласовываем нужную позицию, параметры, оттенок, объем, модель или комплектацию, если это важно для заказа.</p>
+</article>
+<article class="step-card">
+<span class="step-card__num">03</span>
+<h3>Подтверждаем заказ</h3>
+<p>После согласования позиции клиент понимает, что именно будет заказано, и может спокойно подтвердить запрос.</p>
+</article>
+<article class="step-card">
+<span class="step-card__num">04</span>
+<h3>Организуем получение</h3>
+<p>Дальше заказ проходит свой путь до получения клиентом — без ощущения хаоса и неопределенности.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section delivery-info-band delivery-info-band--full">
+<div class="delivery-info-band__full">
+<div aria-hidden="true" class="delivery-info-band__bg"></div>
+<div aria-hidden="true" class="delivery-info-band__overlay"></div>
+<div class="container">
+<div class="delivery-info-band__content delivery-info-band__content--fullwidth">
+<div class="delivery-info-band__text">
+<div class="eyebrow light">Important</div>
+<h2>Что важно подготовить перед запросом</h2>
+<p>
+            Чем точнее клиент формулирует запрос, тем быстрее можно понять нужную позицию и избежать ошибок в выборе.
+          </p>
+</div>
+<div class="delivery-info-band__list">
+<div class="delivery-info-band__item">
+<strong>Название бренда</strong>
+<span>Если клиент уже знает, что ищет.</span>
+</div>
+<div class="delivery-info-band__item">
+<strong>Модель или название товара</strong>
+<span>Особенно важно для колясок, автокресел, парфюма и косметики.</span>
+</div>
+<div class="delivery-info-band__item">
+<strong>Параметры</strong>
+<span>Оттенок, объем, размер, версия, комплектация или нужный список позиций.</span>
+</div>
+<div class="delivery-info-band__item">
+<strong>Фото или ссылка</strong>
+<span>Это помогает быстрее понять, что именно нужно клиенту.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section delivery-note-grid">
+<div class="container">
+<div class="section-head center">
+<div class="eyebrow">For clients</div>
+<h2>Что особенно важно для наших клиентов</h2>
+<p>
+            В таких покупках клиент хочет не просто оформить заказ, а быть уверенным, что его запрос понят правильно.
+          </p>
+</div>
+<div class="delivery-note-grid__cards">
+<article class="delivery-note-card">
+<h3>Понимание позиции</h3>
+<p>Нашим клиентам важно быть уверенными, что речь идет именно о той модели, аромате, составе или товаре, который они искали.</p>
+</article>
+<article class="delivery-note-card">
+<h3>Спокойствие в процессе</h3>
+<p>Хороший сервис ощущается не по громким обещаниям, а по тому, насколько понятно клиенту, что происходит с его заказом.</p>
+</article>
+<article class="delivery-note-card">
+<h3>Уверенность в результате</h3>
+<p>Особенно в категориях, где ошибка в выборе или случайная замена сразу снижает доверие к покупке.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section delivery-final-cta delivery-final-cta--full">
+<div class="delivery-final-cta__full">
+<div aria-hidden="true" class="delivery-final-cta__overlay"></div>
+<div class="container">
+<div class="delivery-final-cta__content">
+<div class="eyebrow light">Request</div>
+<h2>Готовы отправить запрос?</h2>
+<p>
+          Если вы уже знаете нужную позицию, хотите запросить каталог магазина или посмотреть sale-направления, отправьте сообщение. Чем точнее исходные данные, тем быстрее и понятнее можно продолжить работу по запросу.
+        </p>
+<div class="delivery-final-cta__actions">
+<a class="btn btn-dark" href="request.html">Оставить заявку</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="site-footer__top">
+<div class="site-footer__brand">
+<a class="logo logo--footer" href="index.html">
+<span class="logo-main">Avelis</span>
+<span class="logo-sub">Selection</span>
+</a>
+<p class="site-footer__text">
+          Брендовые вещи, косметика, парфюмерия, детские товары и другие позиции по понятному запросу — с акцентом на доверие, спокойствие за выбор и удобный формат работы.
+        </p>
+</div>
+<div class="site-footer__nav">
+<div class="site-footer__col">
+<span class="site-footer__title">Навигация</span>
+<a href="index.html">Главная</a>
+<a href="about.html">О нас</a>
+<a href="delivery.html">Доставка и оплата</a>
+<a href="faq.html">Часто задаваемые вопросы</a>
+<a href="contacts.html">Контакты</a>
+</div>
+<div class="site-footer__col">
+<span class="site-footer__title">Направления</span>
+<a href="fashion.html">Брендовая одежда</a>
+<a href="perfume.html">Косметика и парфюмерия</a>
+<a href="about.html">Детские товары</a>
+<a href="for-professionals.html">Для профессионалов</a>
+<a href="in-stock.html">В наличии</a>
+</div>
+<div class="site-footer__col">
+<span class="site-footer__title">Контакты и соцсети</span>
+<a href="mailto:kelshina45@gmail.com">kelshina45@gmail.com</a>
+<a href="tel:+79114579816">+7 911 457 98 16</a>
+<a href="https://t.me/+79114579816" target="_blank">Telegram</a>
+<a href="tel:+79114579816">imo</a>
+<a href="https://vk.com/id11091933" target="_blank">VK</a>
+<a href="https://www.youtube.com/@SlemFm" target="_blank">YouTube</a>
+</div>
+</div>
+</div>
+<div class="site-footer__bottom">
+<span>© Avelis Selection</span>
+<span>Брендовые позиции, каталоги и товары в наличии</span>
+</div>
+</div>
+</footer>
+<script defer="" src="index.js"></script>
+</body>
+</html>
